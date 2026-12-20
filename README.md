@@ -1,55 +1,74 @@
-# ASCII Eyes
+# 👀 Her Eyes — ASCII Animation
 
-Turns a video into a live ASCII animation using Python and pygame. The characters draw in at the start, like a line-art reveal, then play the video frame by frame.
+A beautiful fullscreen ASCII eyes animation built using Python, Pygame, OpenCV and NumPy.
 
-## Demo
+This project converts a video into an animated ASCII character display, creating a unique visual experience with a dark background and a cinematic draw-in effect.
 
-`ascii_eyes_vscode.mp4` shows the animation on top and the code being typed in VS Code below.
+## ✨ Features
 
-## Project structure
+- Fullscreen ASCII animation
+- Video-to-ASCII conversion
+- Animated character reveal effect
+- Dark navy background
+- Custom character brightness mapping
+- Smooth frame-by-frame playback
+- ESC key to exit fullscreen
 
-```
-ascii-eyes/
+## 🛠️ Technologies Used
+
+- Python
+- Pygame
+- OpenCV
+- NumPy
+
+## 📁 Project Structure
+
+```text
+Her-Eyes/
 ├── ascii_eyes.py
-├── 1000105898.mp4
-├── ascii_eyes_vscode.mp4
-├── README.md
-└── requirements.txt
+├── her_eyes.mp4
+├── requirement.txt
+└── README.md
 ```
 
-## Setup
+## 🚀 Installation & Setup
 
-```
-pip install -r requirements.txt
-```
+**1. Clone the repository**
 
-## Run
-
-1. Put `ascii_eyes.py` and `1000105898.mp4` in the same folder.
-2. Run:
-
-```
-python ascii_eyes.py
+```bash
+git clone https://github.com/nova24galaxy-dev/Her-Eyes-.git
 ```
 
-Press **Esc** to close the window.
+**2. Open the project folder**
 
-## Settings
+```bash
+cd Her-Eyes-
+```
 
-Edit the block at the top of `ascii_eyes.py`:
+**3. Install dependencies**
 
-| Setting | What it does |
+```bash
+python3 -m pip install -r requirement.txt
+```
+
+**4. Run the project**
+
+```bash
+python3 ascii_eyes.py
+```
+
+## 🎮 Controls
+
+| Key | Action |
 |---|---|
-| `VIDEO` | Path to the input video |
-| `COLS` | ASCII characters per row (higher = more detail) |
-| `FONT_SIZE` | Size of each character |
-| `BG` / `INK` | Background and character colors |
-| `INTRO` | Seconds for the draw-in effect |
-| `RAMP` | Characters used, dark to bright |
-| `HIDE_BLACKOUTS` | Holds the last frame during black flashes in the video |
+| ESC | Exit fullscreen |
 
-## How it works
+## 👨‍💻 Author
 
-1. Finds and crops away the black bars around the video.
-2. Shrinks each frame to a grid of `COLS` x rows and converts brightness to a character from `RAMP`.
-3. Draws the grid with pygame, revealing each cell at a random moment during `INTRO`.
+**Shreyash**
+
+GitHub: [@nova24galaxy-dev](https://github.com/nova24galaxy-dev)
+
+---
+
+*Created with Python and creativity.* ❤️
