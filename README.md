@@ -4,6 +4,14 @@ A beautiful fullscreen ASCII eyes animation built using Python, Pygame, OpenCV a
 
 This project converts a video into an animated ASCII character display, creating a unique visual experience with a dark background and a cinematic draw-in effect.
 
+## 🎬 Project Demo
+
+Watch the ASCII Eyes animation:
+
+[▶ Watch Her Eyes Animation](./her_eyes.mp4)
+
+The animation converts the original video into ASCII characters and plays in fullscreen mode.
+
 ## ✨ Features
 
 - Fullscreen ASCII animation
