@@ -2,9 +2,12 @@
 import pygame
 import cv2
 import numpy as np
+import os
 
 # ---------- SETTINGS ----------
 VIDEO = "her_eyes.mp4"
+MUSIC = "background.mp3"
+MUSIC_VOLUME = 0.35
 FONT_SIZE = 15
 BG = (5, 5, 20)
 INK = (240, 220, 205)
@@ -108,6 +111,11 @@ def load_frames(path, cols):
 
 def main():
     pygame.init()
+    pygame.mixer.init()
+    pygame.mixer.music.load(MUSIC)
+    pygame.mixer.music.set_volume(MUSIC_VOLUME)
+    pygame.mixer.music.play(-1)
+
 
     screen = pygame.display.set_mode(
         (0, 0),
@@ -197,3 +205,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
