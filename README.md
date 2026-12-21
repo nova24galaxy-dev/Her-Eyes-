@@ -21,6 +21,8 @@ The animation converts the original video into ASCII characters and plays in ful
 - Custom character brightness mapping
 - Smooth frame-by-frame playback
 - ESC key to exit fullscreen
+- Background violin music
+- Continuous music playback
 
 ## 🛠️ Technologies Used
 
